@@ -1,0 +1,108 @@
+﻿src/components/dashboard/AnalysisOverview.tsx(55,51): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(59,51): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(63,51): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(197,62): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(201,62): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(205,62): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(234,22): error TS18048: 'analysis.cgpaAnalysis' is possibly 'undefined'.
+src/components/dashboard/AnalysisOverview.tsx(234,22): error TS18048: 'analysis.cgpaAnalysis.toppersList' is possibly 'undefined'.
+src/components/dashboard/ReportDownloader.tsx(9,10): error TS2614: Module '"lucide-react"' has no exported member 'Download'. Did you mean to use 'import Download from "lucide-react"' instead?
+src/components/dashboard/ReportDownloader.tsx(9,28): error TS2614: Module '"lucide-react"' has no exported member 'File'. Did you mean to use 'import File from "lucide-react"' instead?
+src/components/dashboard/ReportDownloader.tsx(9,34): error TS2614: Module '"lucide-react"' has no exported member 'FileText'. Did you mean to use 'import FileText from "lucide-react"' instead?
+src/components/dashboard/ResultsDisplay.tsx(108,57): error TS2322: Type '"sgpa" | "cgpa" | null' is not assignable to type '"sgpa" | "cgpa" | undefined'.
+  Type 'null' is not assignable to type '"sgpa" | "cgpa" | undefined'.
+src/components/dashboard/StudentSGPATable.tsx(30,7): error TS2322: Type '{ rank: number; id: string; value: number; isCGPA: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ rank: number; id: string; value: number; isCGPA: boolean; }' is not assignable to type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(46,9): error TS2322: Type '{ rank: number; id: string; value: number; isCGPA: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ rank: number; id: string; value: number; isCGPA: boolean; }' is not assignable to type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(66,5): error TS2322: Type '{ rank: number; id: string; value: number; isCGPA: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ rank: number; id: string; value: number; isCGPA: boolean; }' is not assignable to type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(104,40): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(104,63): error TS2339: Property 'rank' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(106,45): error TS2339: Property 'rank' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(106,79): error TS2339: Property 'rank' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(107,47): error TS2339: Property 'rank' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(108,47): error TS2339: Property 'rank' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(109,32): error TS2339: Property 'rank' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(112,63): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/dashboard/StudentSGPATable.tsx(113,75): error TS2339: Property 'value' does not exist on type 'never'.
+src/components/ui/carousel.tsx(10,20): error TS2709: Cannot use namespace 'UseEmblaCarouselType' as a type.
+src/components/ui/carousel.tsx(87,21): error TS2694: Namespace '"react"' has no exported member 'KeyboardEvent'.
+src/components/ui/command.tsx(4,10): error TS2614: Module '"lucide-react"' has no exported member 'Search'. Did you mean to use 'import Search from "lucide-react"' instead?
+src/components/ui/command.tsx(24,38): error TS2709: Cannot use namespace 'DialogProps' as a type.
+src/components/ui/command.tsx(26,26): error TS2339: Property 'children' does not exist on type 'CommandDialogProps'.
+src/components/ui/context-menu.tsx(3,31): error TS2614: Module '"lucide-react"' has no exported member 'Circle'. Did you mean to use 'import Circle from "lucide-react"' instead?
+src/components/ui/dropdown-menu.tsx(3,31): error TS2614: Module '"lucide-react"' has no exported member 'Circle'. Did you mean to use 'import Circle from "lucide-react"' instead?
+src/components/ui/form.tsx(19,24): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(19,38): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(20,17): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(20,43): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(30,24): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(30,38): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(31,17): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(31,43): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(34,4): error TS2709: Cannot use namespace 'ControllerProps' as a type.
+src/components/ui/input-otp.tsx(3,10): error TS2614: Module '"lucide-react"' has no exported member 'Dot'. Did you mean to use 'import Dot from "lucide-react"' instead?
+src/components/ui/menubar.tsx(3,31): error TS2614: Module '"lucide-react"' has no exported member 'Circle'. Did you mean to use 'import Circle from "lucide-react"' instead?
+src/components/ui/ProfileButton.tsx(4,10): error TS2724: '"lucide-react"' has no exported member named 'User'. Did you mean 'Users'?
+src/components/ui/ProfileDialog.tsx(13,32): error TS2724: '"lucide-react"' has no exported member named 'User'. Did you mean 'Users'?
+src/components/ui/radio-group.tsx(3,10): error TS2614: Module '"lucide-react"' has no exported member 'Circle'. Did you mean to use 'import Circle from "lucide-react"' instead?
+src/components/ui/resizable.tsx(1,10): error TS2614: Module '"lucide-react"' has no exported member 'GripVertical'. Did you mean to use 'import GripVertical from "lucide-react"' instead?
+src/components/ui/table.tsx(72,9): error TS2724: '"react"' has no exported member named 'ThHTMLAttributes'. Did you mean 'HTMLAttributes'?
+src/components/ui/table.tsx(88,9): error TS2724: '"react"' has no exported member named 'TdHTMLAttributes'. Did you mean 'HTMLAttributes'?
+src/pages/Login.tsx(41,16): error TS2347: Untyped function calls may not accept type arguments.
+src/pages/NotFound.tsx(6,10): error TS2614: Module '"lucide-react"' has no exported member 'Home'. Did you mean to use 'import Home from "lucide-react"' instead?
+src/pages/Signup.tsx(97,16): error TS2347: Untyped function calls may not accept type arguments.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(557,5): error TS2322: Type '{ id: string; gpValue: number; hasArrears: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ id: string; gpValue: number; hasArrears: boolean; }' is not assignable to type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(565,5): error TS2322: Type '{ id: string; gpValue: number; hasArrears: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ id: string; gpValue: number; hasArrears: boolean; }' is not assignable to type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(589,17): error TS2339: Property 'hasArrears' does not exist on type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(590,19): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(592,26): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(598,19): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(600,26): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(609,15): error TS2339: Property 'id' does not exist on type 'never'.
+src/utils/excel/reportGenerators/pdfReportGenerator.ts(610,15): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(211,17): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(215,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(224,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(299,17): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(303,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(312,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(333,7): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(362,9): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(399,7): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(422,7): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(490,19): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(516,7): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(643,19): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(648,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(852,17): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(856,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(881,5): error TS2322: Type '{ rank: number; id: string; value: number; }[]' is not assignable to type 'never[]'.
+  Type '{ rank: number; id: string; value: number; }' is not assignable to type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(892,5): error TS2322: Type '{ rank: number; id: string; value: number; }[]' is not assignable to type 'never[]'.
+  Type '{ rank: number; id: string; value: number; }' is not assignable to type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(938,43): error TS2339: Property 'id' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(939,43): error TS2339: Property 'value' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(941,45): error TS2339: Property 'id' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(942,45): error TS2339: Property 'value' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(966,17): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(970,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(991,5): error TS2322: Type '{ id: string; gpValue: number; hasArrears: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ id: string; gpValue: number; hasArrears: boolean; }' is not assignable to type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1000,5): error TS2322: Type '{ id: string; gpValue: number; hasArrears: boolean; }[]' is not assignable to type 'never[]'.
+  Type '{ id: string; gpValue: number; hasArrears: boolean; }' is not assignable to type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1033,17): error TS2339: Property 'hasArrears' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1035,19): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1037,26): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1044,19): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1046,26): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1057,35): error TS2339: Property 'id' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1058,35): error TS2339: Property 'gpValue' does not exist on type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1082,17): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1086,5): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1209,4): error TS2709: Cannot use namespace 'TableCell' as a type.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1247,4): error TS2709: Cannot use namespace 'TableCell' as a type.
+src/utils/excel/reportGenerators/wordReportGenerator.ts(1255,61): error TS2709: Cannot use namespace 'TableRow' as a type.

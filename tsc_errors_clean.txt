@@ -1,0 +1,17 @@
+src/components/ui/carousel.tsx(57,9): error TS2698: Spread types may only be created from object types.
+src/components/ui/carousel.tsx(124,35): error TS2339: Property 'axis' does not exist on type '{}'.
+src/components/ui/carousel.tsx(213,8): error TS2304: Cannot find name 'ArrowLeft'.
+src/components/ui/carousel.tsx(242,8): error TS2304: Cannot find name 'ArrowRight'.
+src/components/ui/command.tsx(25,38): error TS2709: Cannot use namespace 'DialogProps' as a type.
+src/components/ui/form.tsx(17,24): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(17,38): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(18,17): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(18,43): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(28,24): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(28,38): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(29,17): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(29,43): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(32,4): error TS2709: Cannot use namespace 'ControllerProps' as a type.
+src/pages/Login.tsx(41,16): error TS2347: Untyped function calls may not accept type arguments.
+src/pages/NotFound.tsx(6,10): error TS2614: Module '"lucide-react"' has no exported member 'Home'. Did you mean to use 'import Home from "lucide-react"' instead?
+src/pages/Signup.tsx(97,16): error TS2347: Untyped function calls may not accept type arguments.

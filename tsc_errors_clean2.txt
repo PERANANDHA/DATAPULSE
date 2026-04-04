@@ -1,0 +1,17 @@
+src/components/ui/carousel.tsx(2,1): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ui/carousel.tsx(134,22): error TS2304: Cannot find name 'cn'.
+src/components/ui/carousel.tsx(157,20): error TS2304: Cannot find name 'cn'.
+src/components/ui/carousel.tsx(180,18): error TS2304: Cannot find name 'cn'.
+src/components/ui/carousel.tsx(202,18): error TS2304: Cannot find name 'cn'.
+src/components/ui/carousel.tsx(231,18): error TS2304: Cannot find name 'cn'.
+src/components/ui/command.tsx(25,38): error TS2709: Cannot use namespace 'DialogProps' as a type.
+src/components/ui/form.tsx(9,1): error TS2578: Unused '@ts-expect-error' directive.
+src/components/ui/form.tsx(18,24): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(18,38): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(19,17): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(19,43): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(29,24): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(29,38): error TS2709: Cannot use namespace 'FieldValues' as a type.
+src/components/ui/form.tsx(30,17): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(30,43): error TS2709: Cannot use namespace 'FieldPath' as a type.
+src/components/ui/form.tsx(33,4): error TS2709: Cannot use namespace 'ControllerProps' as a type.
